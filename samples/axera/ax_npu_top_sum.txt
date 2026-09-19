@@ -1,0 +1,50 @@
+
+----------------------------------
+|      1. Buffered Taskes in NPU    |
+----------------------------------
+[----core 0 ----:
+[model / task buffered :	   0 	runned :	     535]
+[cv    / task buffered :	   0 	runned :	       0]
+
+
+[----core 1 ----:
+[model / task buffered :	   0 	runned :	       0]
+[cv    / task buffered :	   0 	runned :	       0]
+
+
+
+
+--------------------------------------------------
+|    2. Max/Avg/Min value of Model Running Period   |
+----------------------------------------------------
+
+[model_handle : subgraph_npu_0_b1/0
+	run time | max :   12463	avg :    9435	min :    8657] us
+
+[model_handle : subgraph_npu_0_b1/1
+	run time | max :    1270	avg :     636	min :     611] us
+
+[model_handle : subgraph_npu_0_b1/3
+	run time | max :    2027	avg :    1553	min :    1464] us
+
+
+----------------------------------------
+|    3. Number of Handle for Model       |
+-----------------------------------------
+
+[Models handles	| used :   4    not-used : 196 ]
+
+
+----------------------------------------
+|    4. Number of Handle for CV          |
+-----------------------------------------
+
+[CV handles	| used :   0    not-used :   8 ]
+
+
+----------------------------------------
+|    5. Number of Task ID                |
+-----------------------------------------
+
+[tasks handle  	| used :   0    not-used : 500 ]
+

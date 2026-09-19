@@ -1,0 +1,24 @@
+[package]
+name = "ntop"
+version = "0.1.0"
+edition = "2021"
+description = "Terminal monitor for SoC accelerators -- NPU, hardware video encoder and media memory -- on small Linux devices"
+license = "MIT"
+repository = "https://github.com/nphil/ntop"
+readme = "README.md"
+keywords = ["npu", "monitor", "tui", "embedded", "soc"]
+categories = ["command-line-utilities"]
+
+# No dependencies, deliberately, and this is a product requirement rather than an aesthetic:
+# ntop monitors devices with tens of megabytes of free RAM, where the monitor competing with
+# the workload for memory defeats the point. `std` alone covers everything here -- /proc is
+# text files, the terminal is ANSI escapes, and raw mode is delegated to `stty`, which every
+# one of these boards already ships in busybox. See README.md's "Design constraints".
+[dependencies]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

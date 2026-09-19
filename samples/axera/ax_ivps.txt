@@ -1,0 +1,64 @@
+
+---------------------------------------------- IVPS VERSION -------------------------------------------------------
+[Axera version]: ax_ivps V3.0.0_20250707110135 Jul  7 2025 11:43:09 JK
+---------------------------------------------- INPUT FRAME --------------------------------------------------------
+ GrpId W    H    StrideY StrideC Fmt     Fbc   Level Crop[X    Y    W    H]    BlkId     AddrY     AddrC     PTS            SeqNum      PrivData UserData 
+ 0     0    0    0       0       Y       NONE  0          0    0    0    0     0         0         0         0              0           0        0        
+
+---------------------------------------------- GRP INFO -----------------------------------------------------------
+
+ GrpId Crop[En Mode X    Y    W    H]    DisMode  Pool[Type Id] FRCMode DebugFifo ChnNum ChnCnt Rotate PID PTN
+ 0          N  ABS  0    0    0    0     PREV          COM  -1  RATIO   0         4      4      0      7626   0
+
+---------------------------------------------- FILTER INFO --------------------------------------------------------
+[GrpId ChnId Idx Engine WqIdx] En [DstX0 DstY0 DstW  DstH  Stride] Fmt       Fbc   Level Inplace Crop[En X    Y    W    H] FRC[Src    Dst] SclType
+ 0     -     0   VPP    4      Y   0     0     1920  1080  1920    NV12      NONE  0     N            N  0    0    0    0      0.0    0.0  AUTO    
+ 0     0     0   SCL    0      Y   0     0     1920  1080  1920    NV12      NONE  0     N            N  0    0    0    0     25.0   25.0  AUTO    
+ 0     0     1   TDP    4      Y   0     0     1920  1080  1920    NV12      NONE  0     Y            N  0    0    0    0     25.0   25.0  AUTO    
+ 0     1     0   SCL    1      Y   0     0     1280  720   1280    NV12      NONE  0     N            Y  0    0    1920 1080  25.0   25.0  AUTO    
+ 0     1     1   TDP    5      Y   0     0     1280  720   1280    NV12      NONE  0     Y            N  0    0    0    0     25.0   25.0  AUTO    
+ 0     2     0   SCL    2      Y   0     0     1920  1080  1920    NV12      NONE  0     N            N  0    0    0    0     25.0    5.0  AUTO    
+ 0     3     0   SCL    3      Y   0     0     1280  720   1280    NV12      NONE  0     N            N  0    0    0    0     25.0    5.0  AUTO    
+
+---------------------------------------------- CHN INFO -----------------------------------------------------------
+[GrpId ChnId  Idx Updated] InDepth OutDepth OutSts RefCnt+ RefCnt- Aspect[Mode  AlignW AlignH] Pool[Type Id]
+ 0     -      0   N        2       0        0      0       0              STRET    0      0         COM  -1
+ 0     0      0   N        2       0        0      0       0              STRET    0      0         COM  -1
+ 0     0      1   N        2       0        0      0       0              STRET    0      0         COM  -1
+ 0     1      0   N        2       0        0      0       0              STRET    0      0         COM  -1
+ 0     1      1   N        2       0        0      0       0              STRET    0      0         COM  -1
+ 0     2      0   N        2       0        0      0       0              STRET    0      0         COM  -1
+ 0     3      0   Y        2       2        2      41547   41545          STRET    0      0         COM  -1
+
+---------------------------------------------- ENGINE STATUS ------------------------------------------------------
+[GrpId ChnId Engine WqIdx] Status   InFifoSize PrivSeqNum InFrmCnt  OutFrmCnt ProcTime(us) InFps OutFps BlkMiss Refcnt+ Refcnt- DstW  DstH  
+ 0     -     VPP    4      CREATED  0          208071     208071    208071    7925         25.1  25.1   0       499368  499368  1920  1080  
+ 0     0     SCL    0      CREATED  0          0          0         208071    0             0.0  25.1   0       0       0       0     0     
+ 0     0     TDP    4      CREATED  0          208071     208071    208071    206          25.1  25.1   0       416142  416142  1920  1080  
+ 0     1     SCL    1      CREATED  0          0          0         208071    0             0.0  25.1   0       0       0       0     0     
+ 0     1     TDP    5      CREATED  0          208071     208071    208071    5            25.1  25.1   0       416142  416142  1280  720   
+ 0     2     SCL    2      CREATED  0          0          0         41614     0             0.0   5.0   0       0       0       0     0     
+ 0     3     SCL    3      CREATED  0          0          0         5820      0             0.0   5.0   0       0       0       0     0     
+
+---------------------------------------------- SYNC API -----------------------------------------------------------
+ Engine WqIdx  Status  InFifoSize OutFifoSize PrivSeqNum  InFrmCnt OutFrmCnt ProcTime(us) InFps OutFps BlkMiss DstW  DstH  Stride Fmt   
+ TDP    0      CREATED 0          0           0           0        0         0             0.0   0.0   0       0     0     0      ABGR1555
+ GDC    0      CREATED 0          0           0           0        0         0             0.0   0.0   0       0     0     0      ABGR1555
+ VPP    0      CREATED 0          0           0           0        0         0             0.0   0.0   0       0     0     0      ABGR1555
+
+---------------------------------------------- ENGINE DUTY CYCLE (%) ----------------------------------------------
+             TDP        GDC        VPP       
+             0          0          19         
+
+---------------------------------------------- ENGINE IRQ TOTAL (times) ----------------------------------------------
+             TDP        GDC        VPP       
+             666478     0          0          
+
+---------------------------------------------- ENGINE INFO --------------------------------------------------------
+VPP:  ScaleRange[<8/64   >=8/64  >=16/64 >=24/64 >=32/64 >=40/64 >=48/64 >=56/64 >=1]
+       Level       0       0       0       4       4       4       4       4       4       
+
+---------------------------------------------- ENGINE INFO --------------------------------------------------------
+TDP: WqIdx [bFlip bMirror Rotate bVoOsd bRoOnly] 
+     4      N     N       0      N      N         
+     5      N     N       0      N      N         

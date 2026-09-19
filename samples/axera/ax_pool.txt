@@ -1,0 +1,118 @@
+----SDK VERSION-----------------------------------------------------------------------------------------------------------
+[Axera version]: ax_pool V3.0.0_20250707110135 Jul  7 2025 11:42:55 JK
+----COMMON POOL CONFIG----------------------------------------------------------------------------------------------------
+Index	          0         1
+
+MetaSize       4096      4096
+
+BlkSize	    1382400   3110400
+
+BlkCnt	          9        10
+
+----ALL POOL INFO---------------------------------------------------------------------------------------------------------
+PoolId	IsComm	IsCache	Partition  PhysAddr	MetaSize  BlkSize   BlkCnt  FreeCnt  MinFreeCnt  IsDelayFree
+0	1	0	anonymous  0x4606E000	4096      1384448   9       7        5           0        
+
+
+Index	BlockId	        VIN	IVPS	VO	VENC	JENC	VDEC	JDEC	SKEL	AI	AO	AENC	ADEC	AVS	USER	ReqSize
+1	0x5E000001	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1382400
+
+2	0x5E000002	0	1	0	0	0	0	0	0	0	0	0	0	0	0	1382400
+
+--------------------------------------------------------------------------------------------------------------------------
+PoolId	IsComm	IsCache	Partition  PhysAddr	MetaSize  BlkSize   BlkCnt  FreeCnt  MinFreeCnt  IsDelayFree
+1	1	0	anonymous  0x46C59000	4096      3112960   10      9        7           0        
+
+
+Index	BlockId	        VIN	IVPS	VO	VENC	JENC	VDEC	JDEC	SKEL	AI	AO	AENC	ADEC	AVS	USER	ReqSize
+1	0x5E001001	0	0	0	1	0	0	0	0	0	0	0	0	0	0	3110400
+
+--------------------------------------------------------------------------------------------------------------------------
+PoolId	IsComm	IsCache	Partition  PhysAddr	MetaSize  BlkSize   BlkCnt  FreeCnt  MinFreeCnt  IsDelayFree
+2	0	0	anonymous  0x48A34000	4096      4096      8       4        0           0        
+
+
+Index	BlockId	        VIN	IVPS	VO	VENC	JENC	VDEC	JDEC	SKEL	AI	AO	AENC	ADEC	AVS	USER	ReqSize
+0	0x5E002000	2	0	0	0	0	0	0	0	0	0	0	0	0	0	4096
+
+1	0x5E002001	2	0	0	0	0	0	0	0	0	0	0	0	0	0	4096
+
+2	0x5E002002	1	0	0	0	0	0	0	0	0	0	0	0	0	0	4096
+
+4	0x5E002004	1	0	0	0	0	0	0	0	0	0	0	0	0	0	4096
+
+--------------------------------------------------------------------------------------------------------------------------
+PoolId	IsComm	IsCache	Partition  PhysAddr	MetaSize  BlkSize   BlkCnt  FreeCnt  MinFreeCnt  IsDelayFree
+3	0	1	anonymous  0x48D68000	4096      45056     3       2        1           0        
+
+
+Index	BlockId	        VIN	IVPS	VO	VENC	JENC	VDEC	JDEC	SKEL	AI	AO	AENC	ADEC	AVS	USER	ReqSize
+1	0x5E003001	2	0	0	0	0	0	0	0	0	0	0	0	0	0	42880
+
+--------------------------------------------------------------------------------------------------------------------------
+PoolId	IsComm	IsCache	Partition  PhysAddr	MetaSize  BlkSize   BlkCnt  FreeCnt  MinFreeCnt  IsDelayFree
+4	0	1	anonymous  0x48D8C000	4096      57344     3       2        1           0        
+
+
+Index	BlockId	        VIN	IVPS	VO	VENC	JENC	VDEC	JDEC	SKEL	AI	AO	AENC	ADEC	AVS	USER	ReqSize
+1	0x5E004001	2	0	0	0	0	0	0	0	0	0	0	0	0	0	54144
+
+--------------------------------------------------------------------------------------------------------------------------
+PoolId	IsComm	IsCache	Partition  PhysAddr	MetaSize  BlkSize   BlkCnt  FreeCnt  MinFreeCnt  IsDelayFree
+5	0	1	anonymous  0x48DB9000	4096      24576     3       2        1           0        
+
+
+Index	BlockId	        VIN	IVPS	VO	VENC	JENC	VDEC	JDEC	SKEL	AI	AO	AENC	ADEC	AVS	USER	ReqSize
+1	0x5E005001	2	0	0	0	0	0	0	0	0	0	0	0	0	0	23040
+
+--------------------------------------------------------------------------------------------------------------------------
+PoolId	IsComm	IsCache	Partition  PhysAddr	MetaSize  BlkSize   BlkCnt  FreeCnt  MinFreeCnt  IsDelayFree
+6	0	0	anonymous  0x48DCE000	4096      49152     3       2        2           0        
+
+
+Index	BlockId	        VIN	IVPS	VO	VENC	JENC	VDEC	JDEC	SKEL	AI	AO	AENC	ADEC	AVS	USER	ReqSize
+0	0x5E006000	1	0	0	0	0	0	0	0	0	0	0	0	0	0	49152
+
+--------------------------------------------------------------------------------------------------------------------------
+PoolId	IsComm	IsCache	Partition  PhysAddr	MetaSize  BlkSize   BlkCnt  FreeCnt  MinFreeCnt  IsDelayFree
+7	0	0	anonymous  0x48DF5000	4096      24576     5       3        2           0        
+
+
+Index	BlockId	        VIN	IVPS	VO	VENC	JENC	VDEC	JDEC	SKEL	AI	AO	AENC	ADEC	AVS	USER	ReqSize
+0	0x5E007000	1	0	0	0	0	0	0	0	0	0	0	0	0	0	22880
+
+1	0x5E007001	1	0	0	0	0	0	0	0	0	0	0	0	0	0	22880
+
+--------------------------------------------------------------------------------------------------------------------------
+PoolId	IsComm	IsCache	Partition  PhysAddr	MetaSize  BlkSize   BlkCnt  FreeCnt  MinFreeCnt  IsDelayFree
+8	0	0	anonymous  0x48E18000	4096      73728     1       0        0           0        
+
+
+Index	BlockId	        VIN	IVPS	VO	VENC	JENC	VDEC	JDEC	SKEL	AI	AO	AENC	ADEC	AVS	USER	ReqSize
+0	0x5E008000	1	0	0	0	0	0	0	0	0	0	0	0	0	0	71280
+
+--------------------------------------------------------------------------------------------------------------------------
+PoolId	IsComm	IsCache	Partition  PhysAddr	MetaSize  BlkSize   BlkCnt  FreeCnt  MinFreeCnt  IsDelayFree
+9	0	0	anonymous  0x48E2B000	4096      1044480   1       0        0           0        
+
+
+Index	BlockId	        VIN	IVPS	VO	VENC	JENC	VDEC	JDEC	SKEL	AI	AO	AENC	ADEC	AVS	USER	ReqSize
+0	0x5E009000	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1043280
+
+--------------------------------------------------------------------------------------------------------------------------
+PoolId	IsComm	IsCache	Partition  PhysAddr	MetaSize  BlkSize   BlkCnt  FreeCnt  MinFreeCnt  IsDelayFree
+10	0	0	anonymous  0x48F2B000	4096      4096      2       1        0           0        
+
+
+Index	BlockId	        VIN	IVPS	VO	VENC	JENC	VDEC	JDEC	SKEL	AI	AO	AENC	ADEC	AVS	USER	ReqSize
+0	0x5E00A000	2	0	0	0	0	0	0	0	0	0	0	0	0	0	1020
+
+--------------------------------------------------------------------------------------------------------------------------
+PoolId	IsComm	IsCache	Partition  PhysAddr	MetaSize  BlkSize   BlkCnt  FreeCnt  MinFreeCnt  IsDelayFree
+11	0	0	anonymous  0x48F2F000	4096      2211840   1       0        0           0        
+
+
+Index	BlockId	        VIN	IVPS	VO	VENC	JENC	VDEC	JDEC	SKEL	AI	AO	AENC	ADEC	AVS	USER	ReqSize
+0	0x5E00B000	1	0	0	0	0	0	0	0	0	0	0	0	0	0	2211840
+
+

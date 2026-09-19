@@ -1,0 +1,13 @@
+/target
+**/*.rs.bk
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS noise
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+rootfs / rootfs rw 0 0
+proc /proc proc rw,relatime 0 0
+sysfs /sys sysfs rw,relatime 0 0
+devtmpfs /dev devtmpfs rw,relatime,size=10240k 0 0
+tmpfs / tmpfs rw,relatime,size=45056k 0 0
+debugfs /sys/kernel/debug debugfs rw,relatime 0 0
+cgroup /sys/fs/cgroup cgroup rw,relatime 0 0
+tmpfs /tmp tmpfs rw,relatime,size=8192k 0 0
+ubi0:opt /opt ubifs rw,relatime 0 0
+none /proc/bus/usb usbfs rw,relatime 0 0

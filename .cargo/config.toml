@@ -1,0 +1,10 @@
+[target.armv7-unknown-linux-musleabihf]
+# Rust's musl target ships its own self-contained musl crt objects and libc; the cross gcc
+# below is used only as the final link-step driver, because its `ld` understands ARM
+# relocations while the host one does not ("relocations in generic ELF (EM: 40)" is what you
+# get without this). Its own glibc is never linked, so a glibc-targeting cross toolchain
+# (Debian's `gcc-arm-linux-gnueabihf`) is the right tool despite the target naming "musleabihf".
+#
+# CI does the same thing via CARGO_TARGET_ARMV7_UNKNOWN_LINUX_MUSLEABIHF_LINKER, so a
+# contributor without this file still gets a working cross build.
+linker = "arm-linux-gnueabihf-gcc"

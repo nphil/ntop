@@ -1,0 +1,11 @@
+core:vnpu_1
+time:0
+period:1000000
+utilization:0%
+
+core:vnpu_2
+time:0
+period:1000000
+utilization:0%
+
+

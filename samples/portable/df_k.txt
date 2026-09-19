@@ -1,0 +1,4 @@
+Filesystem           1K-blocks      Used Available Use% Mounted on
+tmpfs                    45056     18420     26636  41% /
+tmpfs                     8192       124      8068   2% /tmp
+ubi0:opt                 81920     45824     36096  56% /opt
